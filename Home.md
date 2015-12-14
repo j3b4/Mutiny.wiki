@@ -2,6 +2,16 @@ Welcome to the PortageMud wiki!
 
 So with Portage I have a present agenda and list of problems/projects/learning opportunities:
 
+1. Clean Up - REFACTORING for Sanity (et la santé)
+    1. fix "look" on board so that it overloads "look" (refer to tutorial world bridge room for example)
+        1. default look on board should display the view outside ship plus just the name of the ship room
+        1. with arguments you can look only inboard or only out to sea
+    1. store global position as a tuple of integers (or floats?)
+        1. Using my forced "setpos" command I input the position as a string. - just clean this up.
+        1. So also need to store position on objects as a tuple.
+        1. object contents should all automatically inherit position. Ie. so that if a sailor jumps overboard at sea, they will end up in the sea rather than back in the room where they boarded or something.
+        1. find out how to update the "globe" (my dictionary of coastal positions) whenever building rooms.
+        1. on that note, add position property to ALL land and coastal rooms (but not ship rooms)
 1. Implement boats.
     1. simple single-room vehicles
         1. DONE: players can enter and steer the boat around other rooms
