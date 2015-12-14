@@ -3,7 +3,7 @@ Welcome to the PortageMud wiki!
 So with Portage I have a present agenda and list of problems/projects/learning opportunities:
 
 1. Clean Up - REFACTORING for Sanity (et la santé)
-    1. **Continue SEA NAVIGATION**
+    1. **Continue [SEA NAVIGATION](SEA NAVIGATION)**
         1. overload "steer" so that it sets the course and then begins to move over time... (see delayed execeution tut)
         1. so I should be able to "steer N" and then the ship will sail N, slowly updating position periodically.
     1. fix "look" on board so that it overloads "look" (refer to tutorial world bridge room for example)
