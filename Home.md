@@ -3,6 +3,9 @@ Welcome to the PortageMud wiki!
 So with Portage I have a present agenda and list of problems/projects/learning opportunities:
 
 1. Clean Up - REFACTORING for Sanity (et la santé)
+    1. **Continue SEA NAVIGATION**
+        1. overload "steer" so that it sets the course and then begins to move over time... (see delayed execeution tut)
+        1. so I should be able to "steer N" and then the ship will sail N, slowly updating position periodically.
     1. fix "look" on board so that it overloads "look" (refer to tutorial world bridge room for example)
         1. default look on board should display the view outside ship plus just the name of the ship room
         1. with arguments you can look only inboard or only out to sea
@@ -22,11 +25,10 @@ So with Portage I have a present agenda and list of problems/projects/learning o
         1. half land and half sea rooms. Characters can walk along the land part using land exits.
         1. boats traverse water-exits
         1. boats can transition from the coastal water to the high sea.  characters should not be able to without a boat
-        1. should be subject to wind and weather eventually
     1. NEXT PROJECT: the high sea
         1. The high sea requires navigation
             1. navigate commands
-        1. longitude and lattitude coordinate grid
+        1. longitude and latitude coordinate grid
     1. connects to all "coastal waters"
     1. subject to weather generally, and wind
 1. Implement Crew (npcs that sail or help you sail) 
@@ -34,3 +36,4 @@ So with Portage I have a present agenda and list of problems/projects/learning o
     1. Ship to ship combat
     1. Naval organization and ranking system
     1. Economy
+    1. WIND & WEATHER at sea, on the coast, and inland
