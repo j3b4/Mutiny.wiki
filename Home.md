@@ -6,6 +6,8 @@ So with Portage I have a present agenda and list of problems/projects/learning o
     1. **Continue [SEA NAVIGATION](SEA NAVIGATION)**
         1. overload "steer" so that it sets the course and then begins to move over time... (see delayed execeution tut)
         1. so I should be able to "steer N" and then the ship will sail N, slowly updating position periodically.
+        1. Announce the upon sighting land OR better yet, automatically "landfall" when entering a coastal coordinate.
+            1. that would stop me from blithely sailing inland.
     1. fix "look" on board so that it overloads "look" (refer to tutorial world bridge room for example)
         1. default look on board should display the view outside ship plus just the name of the ship room
         1. with arguments you can look only inboard or only out to sea
