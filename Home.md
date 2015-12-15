@@ -2,6 +2,8 @@ Welcome to the PortageMud wiki!
 
 So with Portage I have a present agenda and list of problems/projects/learning opportunities:
 
+Moving the agenda etc. to Project_Manifest folder in the source. https://github.com/j3b4/PortageMud/tree/master/Project_Manifest
+
 1. Clean Up - REFACTORING for Sanity (et la santé)
     1. **Continue [SEA NAVIGATION](SEA NAVIGATION)**
         1. overload "steer" so that it sets the course and then begins to move over time... (see delayed execeution tut)
