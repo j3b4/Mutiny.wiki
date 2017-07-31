@@ -1,0 +1,5 @@
+On the topic of whether to simply the mechanics of sailing for the purpose of making the game more widely accessible.  Here's a contrary argument.  My elevator pitch is "Horatio Hornblower meets Dwarf Fortress"  this implies (1) I'm designing a game to please myself, and (2) that might therefore be of interest to others who, like me have an interest in those two properties. 
+
+Hornblower fans would expect a reasonably high level of mechanical accuracy in the simulation of sailing, and carrying out nautical warfare, and in ship management. Dwarf Fortress fans would expect and perhaps relish a steep (and deep) learning curve. Neither would likely be interested in easy sailing.
+
+That said, there is still plenty of room to simplify the physics and mathematics of sailing. Weather, coastlines, ship performance will all be abstracted considerably.
